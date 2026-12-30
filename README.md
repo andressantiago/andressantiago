@@ -2,7 +2,7 @@
 
 ### Currently working on
 - [hackerbarrel](https://www.hackerbarrel.com/) - Free tools for software developers.
-- Frontend for [Healthie](gethealthie.com) - AI native EHR platform.
+- Frontend for [Healthie](https://www.gethealthie.com/) - AI native EHR platform.
 
 ### Experience
 - Frontend Engineer @ Adobe | Behance
